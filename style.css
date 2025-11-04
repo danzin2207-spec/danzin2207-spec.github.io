@@ -1,10 +1,9 @@
 
-@import "header.css";
-@import "global.css";
-@import "footer.css";
-@import "wpost.css";
-@import "introducao.css";
-@import "experiencia.css";
-@import "menu.css";
-@import "formacao.css"; 
-
+@import "global.min.css";
+@import "experiencias.min.css";
+@import "footer.min.css";
+@import "header.min.css";
+@import "postfolio.min.css";
+@import "menu.min.css";
+@import "introducao.min.css";
+@import "formacao.min.css";
